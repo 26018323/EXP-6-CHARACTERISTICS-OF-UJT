@@ -1,7 +1,7 @@
 # EXP-6-CHARACTERISTICS-OF-UJT
 1. AIM
 To plot the characteristics of UJT (2N2446) and to determine the intrinsic stand-off ratio from the graph.
-2. APPARATUS REQUIRED
+2. SOFTWARE REQUIRED LT spice:
 S. No.	Components	Specification	Qty.
 1	UJT	2N2446	1
 2	Resistor	1 kΩ	2
@@ -14,61 +14,20 @@ UJT is the Uni Junction Transistor. It is a three-terminal device. The three ter
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
- 
+ <img width="1600" height="264" alt="WhatsApp Image 2026-11-27 at 2 31 26 PM" src="https://github.com/user-attachments/assets/87b6bb19-de9a-48fa-8ee7-ad095ef905d6" />
+
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
  
-Reference model graph from the supplied record.
-7. PROCEDURE
-1. Set up the circuit as shown in the circuit diagram.
-2. Give the power supply.
-3. By varying the input power supply, take the values of voltage (VE) and current (IE).
-4. Plot the graph between VE and IE.
-5. Find the intrinsic stand-off ratio from the graph.
-8. FORMULA
-VBB = 12 V
-VP = VD + ηVBB
-Therefore, η = (VP − VD) / VBB
-Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
-9. OBSERVATION
+ <img width="1382" height="210" alt="Screenshot 2026-11-27 142035" src="https://github.com/user-attachments/assets/00478c33-ad14-4cf4-957a-b8c54f0d0cc8" />
+<img width="1600" height="264" alt="WhatsApp Image 2026-11-27 at 2 31 26 PM" src="https://github.com/user-attachments/assets/a1ba21f1-b428-4f97-8b11-fbfb09ae843f" />
+<img width="1447" height="210" alt="ED exp 6 g1 ujt" src="https://github.com/user-attachments/assets/b7c9287e-66a9-41c0-aca2-719f95adf227" />
+<img width="252" height="165" alt="ED lib ex 6" src="https://github.com/user-attachments/assets/58eb1304-c108-4d2f-9ab3-fc21616b37ed" />
+ 
 
-Simulation Results:
-
-
-
-
-For VBB = 5 V and VBB = 8 V
-VBB = 5 V		VBB = 8 V	
-VE (V)	IE (mA)	VE (V)	IE (mA)
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-10. CALCULATION
-
-
-
-For VBB = 5 V:
-Peak voltage, VP = 3.3 V
-Diode voltage, VD = 3.3 − 2.8 = 0.5 V
-η = (VP − VD) / VBB
-η = (3.3 − 0.5) / 5 = 2.8 / 5 = 0.56
-Therefore, η = 0.56
 11. RESULT
 The characteristics of UJT were plotted and the intrinsic stand-off ratio was found.
 Intrinsic stand-off ratio, η = 0.56
